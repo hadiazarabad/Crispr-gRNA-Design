@@ -1,0 +1,19 @@
+CRISPR gRNA Design – HPRT1 Benchmark
+==============================================
+
+Total gRNAs designed: 2735
+Guides with Doench 2016 measurements: 17
+
+Correlation with experimental knockout (Percent Peptide):
+  Pearson r   : -0.453
+  Spearman rho: -0.528
+
+Correlation with Azimuth predictions (published model):
+  Pearson r   : 0.508
+
+Top 5 guides by pipeline combined score (with measurements):
+  GATGTGATGAAGGAGATGGG | Combined 100.0 | %Peptide 26.1
+  GAAAGGGTGTTTATTCCTCA | Combined 85.0 | %Peptide 17.4
+  GGGGACATAAAAGTAATTGG | Combined 85.0 | %Peptide 53.7
+  CTCATGGACTAATTATGGAC | Combined 77.5 | %Peptide 20.2
+  CAGATTAGTGATGATGAACC | Combined 77.5 | %Peptide 6.4
