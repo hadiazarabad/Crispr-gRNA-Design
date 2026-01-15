@@ -1,15 +1,15 @@
-# CRISPR gRNA Design Benchmark - HPRT1 (Doench 2016)
+## CRISPR gRNA Design Benchmark (HPRT1)
 
-I reimplemented a CRISPR design workflow and evaluated it on the **Doench et al. 2016** (Nat Biotech) screen that powers the Azimuth scoring model. The goal was to design therapeutic-style sgRNAs for the **HPRT1 locus** (a classic benchmark gene), score them with transparent sequence rules, and compare my rankings against the published experimental knockout efficiencies.
+Rule-based gRNA design pipeline for the HPRT1 locus, benchmarked against the Doench et al. (2016) experimental dataset and validated versus Azimuth predictions.
 
-## What I did
-- Pulling real CRISPR screening data from GitHub (Doench 2016 FC＋RES dataset)
-- Fetching genomic sequence from Ensembl REST (HPRT1, ENSG00000165704)
-- Enumerating all NGG-compatible spacers within a locus (4.7k PAMs → 2.7k filtered guides)
-- Implementing heuristic efficiency rules (GC windows, seed composition, PAM-proximal G)
-- Estimating on-locus off-target counts (≤3 mismatches) to approximate specificity
-- Correlating my scores with experimental knock-out (% peptide remaining) and Azimuth predictions
-- Translating results into publication-style plots and a reproducible notebook-free pipeline
+### Scoring & filters
+- PAM enumeration
+- **GC content filter: 40–60%**
+- efficiency scoring using seed composition + PAM-proximal features
+- on-locus off-target counting
+
+### Output
+- Ranked guide list + comparison against published knockout efficiencies
 
 ## Installation
 ```bash
